@@ -1,0 +1,17 @@
+export const colors = {
+  gray: "#777",
+  white: "#FFF",
+  black: "#000",
+  tomato: "tomato",
+  primaryColor: "rgba(24,177,249, 1)",
+  dodgerBlue: "rgba(24,177,249, 1)",
+  primaryDark: "rgba(11,79,132,1)",
+  primaryShade: "rgba(rgba(33, 118, 245, .2))",
+  // primaryShade: "#CCCCCC30",
+  yellow: "orange",
+  silver: "silver",
+  low: "rgba(0,0,0,.05)",
+  heated: "rgb(245,86,13)",
+  lighGray: "#AAAAAA70",
+  primaryGreen: "#339922",
+};

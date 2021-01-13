@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Ghx",
+    "slug": "Ghx",
+    "version": "1.0.4",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "lk.akto.ghx",
+      "buildNumber": "1.0.10",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to take pictures of gem stones.",
+        "NSPhotoLibraryUsageDescription": "This app uses the photo library to allow users to upload pictures of gem stones from their library."
+      }
+    },
+    "android": {
+      "package": "lk.akto.ghx",
+      "versionCode": 10,
+      "useNextNotificationsApi": true,
+      "permissions": [
+        "CAMERA",
+        "CAMERA_ROLL",
+        "NOTIFICATIONS",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "notification": {
+      "iosDisplayInForeground": true
+    }
+  }
+}
